@@ -1,0 +1,21 @@
+wordpress-pulse-migrator/
+├── public
+│   ├── favicon.ico
+│   └── favicon.svg
+├── scripts
+│   └── genera-estructura.mjs
+├── src
+│   ├── assets
+│   │   ├── astro.svg
+│   │   └── background.svg
+│   ├── components
+│   │   └── Welcome.astro
+│   ├── layouts
+│   │   └── Layout.astro
+│   └── pages
+│       └── index.astro
+├── astro.config.mjs
+├── package-lock.json
+├── package.json
+├── README.md
+└── tsconfig.json
